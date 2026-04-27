@@ -1,0 +1,9 @@
+#!/bin/bash
+
+echo "Before replacement:"
+cat file.txt
+
+sed -i 's/hello/hi/g' file.txt
+
+echo "After replacement:"
+cat file.txt

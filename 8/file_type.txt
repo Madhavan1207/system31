@@ -1,0 +1,3 @@
+#!/bin/bash
+echo "Files with .txt and .sh extension:"
+ls | egrep "\.txt$|\.sh$"

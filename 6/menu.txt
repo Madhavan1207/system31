@@ -1,0 +1,16 @@
+#!/bin/bash
+
+echo "Enter two numbers:"
+read a b
+
+echo "1.Add 2.Subtract 3.Multiply 4.Divide"
+echo "Enter choice:"
+read ch
+
+case $ch in
+1) echo "Result = $((a+b))" ;;
+2) echo "Result = $((a-b))" ;;
+3) echo "Result = $((a*b))" ;;
+4) echo "Result = $((a/b))" ;;
+*) echo "Invalid choice" ;;
+esac

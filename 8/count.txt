@@ -1,0 +1,13 @@
+#!/bin/bash
+
+echo "Enter filename:"
+read file
+
+echo "Number of lines:"
+grep -c "" "$file"
+
+echo "Number of words:"
+grep -o -w . "$file" | wc -l
+
+echo "Number of characters:"
+wc -m "$file"

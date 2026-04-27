@@ -1,0 +1,4 @@
+#!/bin/bash
+
+echo "Duplicate lines:"
+sort file.txt | uniq -d

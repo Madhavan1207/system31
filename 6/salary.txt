@@ -1,0 +1,12 @@
+#!/bin/bash
+
+echo "Enter basic salary:"
+read basic
+
+da=$((basic*40/100))
+hra=$((basic*20/100))
+gross=$((basic+da+hra))
+
+echo "DA = $da"
+echo "HRA = $hra"
+echo "Gross Salary = $gross"

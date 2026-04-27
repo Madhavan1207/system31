@@ -1,0 +1,23 @@
+#!/bin/bash
+
+echo "Enter elements:"
+read -a arr
+
+echo "Enter element to search:"
+read key
+
+found=0
+
+for i in "${arr[@]}"
+do
+  if [ "$i" = "$key" ]; then
+    found=1
+    break
+  fi
+done
+
+if [ $found -eq 1 ]; then
+  echo "Element found"
+else
+  echo "Element not found"
+fi

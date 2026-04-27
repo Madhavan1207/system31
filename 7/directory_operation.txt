@@ -1,0 +1,16 @@
+#!/bin/bash
+
+echo "Current Directory:"
+pwd
+
+echo "Directory Contents:"
+ls
+
+echo "Creating new directory:"
+mkdir mydir
+
+echo "Writing content to file:"
+echo "Hello Siddharth" > mydir/file.txt
+
+echo "Copying directory to home:"
+cp -r mydir ~

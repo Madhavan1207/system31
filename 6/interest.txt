@@ -1,0 +1,10 @@
+#!/bin/bash
+
+echo "Enter Principal, Rate and Time:"
+read p r t
+
+si=$((p*r*t/100))
+ci=$(echo "scale=2; $p*(1+$r/100)^$t" | bc -l)
+
+echo "Simple Interest = $si"
+echo "Compound Interest = $ci"

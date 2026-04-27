@@ -1,0 +1,11 @@
+#!/bin/bash
+
+echo "Enter name:"
+read name
+
+if [ -e "$name" ]; then
+  echo "Exists"
+else
+  echo "Not exists, creating..."
+  mkdir "$name"
+fi
